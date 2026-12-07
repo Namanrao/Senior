@@ -1,6 +1,7 @@
 {
   "name": "senior",
   "version": "1.0.0",
+  "type": "module",
   "description": "A platform to get connected with your mentor",
   "main": "index.js",
   "scripts": {
