@@ -1,5 +1,7 @@
 // External Modules
+import "dotenv/config";
 import express from "express";
+import { connectToDB } from "./config/db.config.js";
 
 // Create the instance of the express
 const app = express();
@@ -14,4 +16,5 @@ app.get("/", (req, res) => {
 
 app.listen(port, () => {
   console.log(`Server is listening on port ${port}`);
+  connectToDB();
 });
